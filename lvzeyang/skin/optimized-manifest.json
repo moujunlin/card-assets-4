@@ -1,0 +1,849 @@
+{
+  "source_count": 120,
+  "bytes_before": 17072724,
+  "bytes_after": 5568864,
+  "stretch_groups_pixel_exact_reassembly": 8,
+  "alpha_unchanged": true,
+  "files": [
+    {
+      "file": "sunny-message-character-full.webp",
+      "bytes_before": 698998,
+      "bytes_after": 440098,
+      "sha256": "ee618fbb3ffdc91b3baa01a5be0ed0b38a1f8c91296b15d8522ca3865c229346",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-character-top.webp",
+      "bytes_before": 359800,
+      "bytes_after": 225412,
+      "sha256": "32651b6aa6796cc6336cb8ad9ccdfbf5e236c440170ff5437f0388504d538b87",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-character-middle.webp",
+      "bytes_before": 1238,
+      "bytes_after": 796,
+      "sha256": "cbce7eb1b5de7e19de108ff912184182119f13fc2ed44c046636648702727893",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-character-bottom.webp",
+      "bytes_before": 338168,
+      "bytes_after": 211404,
+      "sha256": "ffcb8d5b30398347489010e43bdd8beab32a9cb5b631ff7edb021a9e1d0c2118",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-character-full.webp",
+      "bytes_before": 619682,
+      "bytes_after": 368566,
+      "sha256": "174c6b1d6b7f1c3c09427fd82147ec5523f5c6cc563edeec5d99c61364cd7bb4",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-character-top.webp",
+      "bytes_before": 306646,
+      "bytes_after": 179960,
+      "sha256": "905c16df900460c5a4f3973dda41a5f9725a749a8d940a9c914ca6af344766a1",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-character-middle.webp",
+      "bytes_before": 1086,
+      "bytes_after": 556,
+      "sha256": "e954ce9fff178f620bf1bc3e700d7e1fc3393414ae11207e1c2eb8a7cc6dc189",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-character-bottom.webp",
+      "bytes_before": 301886,
+      "bytes_after": 177818,
+      "sha256": "ef4158a31342abb4d23de2c048cb2337fe7188a20194969285d192ad1bca5258",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-user-full.webp",
+      "bytes_before": 550916,
+      "bytes_after": 317564,
+      "sha256": "48bc0e1b961608a7d5321e49ed79feb10dbe2cd82ccb334b11f77ac6ea8002a1",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-user-top.webp",
+      "bytes_before": 284562,
+      "bytes_after": 160662,
+      "sha256": "99910f048e091b4d16bf3186bff5d2547935ab4e98ed0665685075e1ff9957f5",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-user-middle.webp",
+      "bytes_before": 1324,
+      "bytes_after": 816,
+      "sha256": "6a1bda76478a46dc55e6a472fd5e3b1ff8813ffe2c57a8eaccc800ff60afa812",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-message-user-bottom.webp",
+      "bytes_before": 259036,
+      "bytes_after": 149992,
+      "sha256": "7c8106808c25635ccc0c8281c9bd1edc866f6c9f1c328e40242ec5709b48c811",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-user-full.webp",
+      "bytes_before": 327828,
+      "bytes_after": 196982,
+      "sha256": "8cd53bf389b16ae982a0cadc8bfc918d790f037ff6efdfdd7fff706c937b3f2b",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-user-top.webp",
+      "bytes_before": 205146,
+      "bytes_after": 121498,
+      "sha256": "cfeb9267224f0a61cd614312363d80a6f0b6df18bb0669b64d44a6dae3fd6aec",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-user-middle.webp",
+      "bytes_before": 1384,
+      "bytes_after": 910,
+      "sha256": "9def2a70b81b2830f404da12afccf0f4e305bf333195d1cd81739a4516fa7766",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-message-user-bottom.webp",
+      "bytes_before": 118844,
+      "bytes_after": 71558,
+      "sha256": "9696b021b16cb54489964014eb84a4c62551ac947fa72df93137f0890ed12bb9",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-thought-expanded-full.webp",
+      "bytes_before": 273392,
+      "bytes_after": 154018,
+      "sha256": "94463ecc00d61b8c3f984a33fee088dc4314255c933628f21c2fe17a7efba11a",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-thought-expanded-top.webp",
+      "bytes_before": 142884,
+      "bytes_after": 81142,
+      "sha256": "02e5dc7ccc2cb8b13e2cbc172d321d35845e084af0ae1a5318e6ae531eaee55c",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-thought-expanded-middle.webp",
+      "bytes_before": 932,
+      "bytes_after": 582,
+      "sha256": "86be737ad19b7548c13106d8392fbc68d5fdda2414115750e837c8e0f0ad14a2",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-thought-expanded-bottom.webp",
+      "bytes_before": 131484,
+      "bytes_after": 73932,
+      "sha256": "16f1f1bafc745793d4c7cbaecf9fe5f83ed50990fdc6cb06422fe61eb709b98a",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-composer-full.webp",
+      "bytes_before": 155076,
+      "bytes_after": 94384,
+      "sha256": "b1d6785019bfecf11e9b94ffb58d77fb115810f226f915de8064e4e2533f84a4",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-composer-top.webp",
+      "bytes_before": 75226,
+      "bytes_after": 46232,
+      "sha256": "79f28b268bd8e071f422f844170c40c2e60acbccb7e9568b870c6ed85c512f1f",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-composer-middle.webp",
+      "bytes_before": 992,
+      "bytes_after": 656,
+      "sha256": "d5a8e0623e48900af983c05190583cbb29a64b769a43bd1335b77c8c120be4ff",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-composer-bottom.webp",
+      "bytes_before": 79914,
+      "bytes_after": 48146,
+      "sha256": "b5f2c71fab93da8a1fde64f9ed96f880a287c0fe18919818d8942465589cebac",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-thought-expanded-full.webp",
+      "bytes_before": 306140,
+      "bytes_after": 186994,
+      "sha256": "1750bb8a4d7b185a26cbcf5eeb62ceb51e55ef6d0b621b99793a74883664a317",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-thought-expanded-top.webp",
+      "bytes_before": 172630,
+      "bytes_after": 104208,
+      "sha256": "3fce4f34fe108278504fc267ad722ed54375305b498b0ec1771538a4c623b6b5",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-thought-expanded-middle.webp",
+      "bytes_before": 966,
+      "bytes_after": 558,
+      "sha256": "87b1f9f7011bfc4d75574310e3d85d06e7e091cad481d77bfb06bb2fcbd9798c",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-thought-expanded-bottom.webp",
+      "bytes_before": 136032,
+      "bytes_after": 83882,
+      "sha256": "73df77e95e1e5e28b952e2bf58578dfa6d9b6008db366414eba46d5707e5c60b",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-composer-full.webp",
+      "bytes_before": 166650,
+      "bytes_after": 103340,
+      "sha256": "53d7b8fe0fd37e01669cdd78935cc71ec58485406e44bcf481b96613ceda3083",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-composer-top.webp",
+      "bytes_before": 96406,
+      "bytes_after": 58326,
+      "sha256": "254a2149fd3c2bbc4a61e6bd9da803e0feea7a8a55bd3082ea4058c54fffbcf8",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-composer-middle.webp",
+      "bytes_before": 1010,
+      "bytes_after": 664,
+      "sha256": "d967505e82f1d52aa701ac2f44f14f451d8588f3f7bea77a368e6dc5ed197807",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "dark-composer-bottom.webp",
+      "bytes_before": 70128,
+      "bytes_after": 44616,
+      "sha256": "c71e1530e4095a267afa92f5c9e351ab7564d14aa9fe4f951971ec34dc91990e",
+      "encoding": "shared RGB rounding <=2/255 + lossless WebP"
+    },
+    {
+      "file": "sunny-bg-desktop.webp",
+      "bytes_before": 967070,
+      "bytes_after": 74440,
+      "sha256": "9164e00f0ac1631420ba2f253e906574c51396cb7fc683a55d0a760a98df74a7",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-bg-desktop.webp",
+      "bytes_before": 887410,
+      "bytes_after": 49302,
+      "sha256": "ab8f9ad44f832bebdccaf275ebbf88e5c783b46f89b29eb95f0d7d168fabed68",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-bg-mobile.webp",
+      "bytes_before": 982038,
+      "bytes_after": 80484,
+      "sha256": "ac91a81cb28a560357c99c588c58aa772f945ac39acf0010aa18718845bb9540",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-bg-mobile.webp",
+      "bytes_before": 878088,
+      "bytes_after": 60630,
+      "sha256": "f1b1ff77022d228872caf6524161fe9a7d5f095dd597bcff01b45052a43c3054",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-loading-desktop.webp",
+      "bytes_before": 982396,
+      "bytes_after": 65172,
+      "sha256": "1e71b6782242e77e2b2c45532225da4b89e17d310269130e9d02510f00ef6288",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-loading-desktop.webp",
+      "bytes_before": 870504,
+      "bytes_after": 50972,
+      "sha256": "f4575cdbafd6297f53bba5eecb86de993e4c937bd2caf2d46aab5a3f83826188",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-loading-mobile.webp",
+      "bytes_before": 957424,
+      "bytes_after": 62312,
+      "sha256": "3be06dcfce0437f155c11690674f883a90cdc2e3b5687dcb3bcf4d7c2d0aba1c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-loading-mobile.webp",
+      "bytes_before": 796686,
+      "bytes_after": 48370,
+      "sha256": "34c7aba3b6d40d25a7b73658cc747cf96d47ac4e0ef31244a3afd97beaef3487",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-ai-config-normal.webp",
+      "bytes_before": 52894,
+      "bytes_after": 20428,
+      "sha256": "8cf44b5482c646682d0c489e572a570c7dec4adfc9759e19aac96ca8b6f769fb",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-api-normal.webp",
+      "bytes_before": 35712,
+      "bytes_after": 12800,
+      "sha256": "4a2c69cdfb670deaf56f52c22d7ee5f242c03ea40b96b1a23e5a54fa96e74ee9",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-formatting-normal.webp",
+      "bytes_before": 49022,
+      "bytes_after": 21262,
+      "sha256": "04bef4d3a7509395a275c9077ba13840289c7018c7a6f0f77488bf87ee87a39e",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-worldinfo-normal.webp",
+      "bytes_before": 44136,
+      "bytes_after": 16330,
+      "sha256": "c78cc92444b8d8f5fe7bfd51cd7581e7e3d3dfd6091247c2bc2aef67b7c6cc22",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-user-settings-normal.webp",
+      "bytes_before": 38474,
+      "bytes_after": 17210,
+      "sha256": "09e9d6301fba08c307c7df3a80eed297cb7388739c7a49f7070f204f6ee2e148",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-backgrounds-normal.webp",
+      "bytes_before": 37296,
+      "bytes_after": 13616,
+      "sha256": "31d3f67753ed6df35b846aff2f0958475a8c94ee3709baf1b8f4d03b6cf563d4",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-extensions-normal.webp",
+      "bytes_before": 49922,
+      "bytes_after": 24478,
+      "sha256": "da511d23b721a012328318e71b010852d43c23c51c9ce9e5205d98e69bdf456a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-persona-normal.webp",
+      "bytes_before": 34956,
+      "bytes_after": 15824,
+      "sha256": "d72a7b8395c175d6e0d7b149fe2524821dddd265bd10f5601f8b18f84ec8133f",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-character-normal.webp",
+      "bytes_before": 40966,
+      "bytes_after": 19910,
+      "sha256": "20191e73f20f5bc23408b511b56b4a7beed53a14a110c404ef9ef92b3a3deb86",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-blank-normal.webp",
+      "bytes_before": 30736,
+      "bytes_after": 10924,
+      "sha256": "ca9d2711011b872beb92f986f044af9f2d60048a919b2430c3c328cd01cb4c7c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-ai-config-selected.webp",
+      "bytes_before": 58144,
+      "bytes_after": 22150,
+      "sha256": "283548c10713b66186ca29258e9cfe697e6279f0145eaeae7d7838dac609d3d4",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-api-selected.webp",
+      "bytes_before": 38614,
+      "bytes_after": 13708,
+      "sha256": "276416143c2867b915f337349d93fccce63b48d70558c25eb6c1e02d35690f80",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-formatting-selected.webp",
+      "bytes_before": 53390,
+      "bytes_after": 22784,
+      "sha256": "b13117ba1f7540883e5a1cf78580d08f612463b5b3e689dc920a5f03bae7647a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-worldinfo-selected.webp",
+      "bytes_before": 51144,
+      "bytes_after": 18902,
+      "sha256": "16e868571576dfe48583d2590a044d599ddca9deeb223cb5729802c1ae0897d1",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-user-settings-selected.webp",
+      "bytes_before": 40804,
+      "bytes_after": 17378,
+      "sha256": "904177999275e45a6409ec92f3939fab3670ec5d8e51087794cd45947db2e446",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-backgrounds-selected.webp",
+      "bytes_before": 39350,
+      "bytes_after": 14568,
+      "sha256": "03ef542dc4f8431eb53f0641098ff605043fba68fb8a4fd5096334b78c58ea0a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-extensions-selected.webp",
+      "bytes_before": 54894,
+      "bytes_after": 26570,
+      "sha256": "ae143d4a299c1d05c478b2d19de6ea97181a5c89473765a0729b19a02161c24c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-persona-selected.webp",
+      "bytes_before": 38636,
+      "bytes_after": 17340,
+      "sha256": "2e2885a7f79b4c9f97af47c199edb6b024ab05cde5af0b7fbb4499513a3078c0",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-character-selected.webp",
+      "bytes_before": 41356,
+      "bytes_after": 20394,
+      "sha256": "e4c4c21958fe63e5851b192fbcf2f622f26cce694f7003d324db459354b0be11",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-nav-blank-selected.webp",
+      "bytes_before": 33358,
+      "bytes_after": 11794,
+      "sha256": "90c2f4034f39201c97ac9876c3b4be8fa14bdcb8d0e9c811d7372b55d4a89eb7",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-ai-config-normal.webp",
+      "bytes_before": 54560,
+      "bytes_after": 21368,
+      "sha256": "4e40ceccb28ef273f4fec17e0fb5cf40eb9c695bd2b860d7d6a1b8b24d25cca9",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-api-normal.webp",
+      "bytes_before": 38254,
+      "bytes_after": 14742,
+      "sha256": "2306113c939ac8904ee732d34ae7c99b3e18238767ee2a97df585d133a26fe75",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-formatting-normal.webp",
+      "bytes_before": 43370,
+      "bytes_after": 16610,
+      "sha256": "e67e64ddd938a9ca2cc8909cd1410e289aa41981d60518a00615168bab4c4ef9",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-worldinfo-normal.webp",
+      "bytes_before": 46456,
+      "bytes_after": 17456,
+      "sha256": "03dc599323ac97ce772e19add1e3157b31bbff0bd7945707f13920ccff4de300",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-user-settings-normal.webp",
+      "bytes_before": 29338,
+      "bytes_after": 15930,
+      "sha256": "4b63653384ea5f1bc0af9f7537cb273da01b53e7b1265696ece50a6c405ea613",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-backgrounds-normal.webp",
+      "bytes_before": 39242,
+      "bytes_after": 14284,
+      "sha256": "df311db1ba5976e72bbfb0eb436022602ec4ca88371bcae65d85a9cf58a99328",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-extensions-normal.webp",
+      "bytes_before": 45952,
+      "bytes_after": 20516,
+      "sha256": "aea59d5bbf181d06deb081835869d549db97d30204c7d13d71835a95015d971a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-persona-normal.webp",
+      "bytes_before": 30764,
+      "bytes_after": 12886,
+      "sha256": "5f026e64ab51490b077c209636c448e317b1479a2e3c407543155e069920560a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-character-normal.webp",
+      "bytes_before": 38428,
+      "bytes_after": 18714,
+      "sha256": "27b7b20b885e7099df9456f70120357af5c689ac7a95e691cca9b8f7a2460052",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-blank-normal.webp",
+      "bytes_before": 29826,
+      "bytes_after": 10992,
+      "sha256": "36d52567b64b75e93c0557b121f980ede20d93879490c5b3d9916d1d4350f347",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-ai-config-selected.webp",
+      "bytes_before": 58846,
+      "bytes_after": 22256,
+      "sha256": "22034e716583b45e693ba9ec5d810d97e928a871f9f68e1678ca0f26f63840c3",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-api-selected.webp",
+      "bytes_before": 41112,
+      "bytes_after": 15460,
+      "sha256": "2b5f10974ed7f6cc0079f130a6cef8f53f6e8997ce0af78658e88df683071a9b",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-formatting-selected.webp",
+      "bytes_before": 48374,
+      "bytes_after": 17996,
+      "sha256": "ac0c718022cad439a6aa738108502479fb49f90981d8c6cd71af04b9668eb61e",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-worldinfo-selected.webp",
+      "bytes_before": 50662,
+      "bytes_after": 18788,
+      "sha256": "1749b0b196500308bded066dea27d7670902e3bbdc12889d2625f4349a668c5a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-user-settings-selected.webp",
+      "bytes_before": 31894,
+      "bytes_after": 16394,
+      "sha256": "c04f72634a837af8b3001fb951db0a41bb4be92f9a6e994a0ee2865cf194c68d",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-backgrounds-selected.webp",
+      "bytes_before": 41862,
+      "bytes_after": 15468,
+      "sha256": "6f30ba19a18f050b3c064de8ee85ae002662c491bb3066c658919717bd98418d",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-extensions-selected.webp",
+      "bytes_before": 49836,
+      "bytes_after": 21472,
+      "sha256": "d900ea6a18409d0e7d28d62b5204bc7a10d91874618bb0857b21fc00a6734306",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-persona-selected.webp",
+      "bytes_before": 34726,
+      "bytes_after": 14982,
+      "sha256": "a3cd920fa78def10b0992423f62b212bf7a945170f6c9ebfb261af94b416cdff",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-character-selected.webp",
+      "bytes_before": 43494,
+      "bytes_after": 20668,
+      "sha256": "5940a2f2089ac8c0ddc0de7380d9e3d0fa41f83d03afd8e6ad459190f9d487ea",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-nav-blank-selected.webp",
+      "bytes_before": 33696,
+      "bytes_after": 12544,
+      "sha256": "63f4000c143697948634bd0b125d1837421a14cdb8043bf0996ffb30318ba6b6",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-thought-collapsed.webp",
+      "bytes_before": 97970,
+      "bytes_after": 26816,
+      "sha256": "9ee67dac0b1492c8e3a061e966e54934af4bfd38462b9957ccfe4c960391a45b",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-thought-collapsed.webp",
+      "bytes_before": 74776,
+      "bytes_after": 24700,
+      "sha256": "438f0deffc48bb24b443316ac66fdd7f93232956d7b6577772999972f4432ec0",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-topbar.webp",
+      "bytes_before": 67558,
+      "bytes_after": 29736,
+      "sha256": "8c338c6cb98132b6efa629260e48004685296d10f548b6e8af32266464726dee",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-topbar.webp",
+      "bytes_before": 58962,
+      "bytes_after": 29758,
+      "sha256": "56da4b1425a3ee9b3283c3fdf420c01ed9c6236457f42ba8ede5f2bf94a7e30b",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-scroll-track.webp",
+      "bytes_before": 32090,
+      "bytes_after": 15854,
+      "sha256": "073319eeb536216084db83c75de354c82b0619a53505eaec693c8b6eda6f1a1c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-scroll-track.webp",
+      "bytes_before": 30858,
+      "bytes_after": 15152,
+      "sha256": "91aac958714049ddfd8e0b2d3b18233d8316f23f963c234e7112fcda619f5348",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-avatar-character.webp",
+      "bytes_before": 43866,
+      "bytes_after": 18748,
+      "sha256": "ca6211b96666eff19746a8be1da0de006a800ffd70807d46b645240967876d7d",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-avatar-user.webp",
+      "bytes_before": 39518,
+      "bytes_after": 17492,
+      "sha256": "a5bab1631761276abfbef9814e1d88c2d907e07b03e1a2c4a0c1aa08ac2ab56e",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-badge-character.webp",
+      "bytes_before": 32914,
+      "bytes_after": 10462,
+      "sha256": "d055b3a61a03dca7bb313b8de415ca09f8898c7e83b2aaf3f4dff5dcdf83515c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-badge-user.webp",
+      "bytes_before": 31436,
+      "bytes_after": 10856,
+      "sha256": "8a51f9c60a78543df7d1a330caaf90b2227c5f4c17dbdee5679bd7db51d2fbbf",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-btn-menu.webp",
+      "bytes_before": 49132,
+      "bytes_after": 16408,
+      "sha256": "365b53bef464acd2c9ceef0eb3fd1070516b9c868ef612bf1935e4e73e5f5bc2",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-btn-wand.webp",
+      "bytes_before": 22692,
+      "bytes_after": 10330,
+      "sha256": "c87d6b0ffd380268981bd22191201a26b76b87b1593b975e918cea2ca667e974",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-btn-send.webp",
+      "bytes_before": 48952,
+      "bytes_after": 15634,
+      "sha256": "666d6e7f10183bb962b2da5c085da49e69d02459916af28e9fa968ea954e8c78",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-btn-stop.webp",
+      "bytes_before": 45554,
+      "bytes_after": 14658,
+      "sha256": "0452bade10a018ca912303bbadf901bcb42d9b36f3f6b94fc0a8d72bdc9b26fd",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-btn-blank.webp",
+      "bytes_before": 42044,
+      "bytes_after": 12732,
+      "sha256": "95ea7909af4eb41ef0f01e3730033959de550fadd7db2d0578c28c3effa3f3f7",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-action-reply.webp",
+      "bytes_before": 41212,
+      "bytes_after": 12752,
+      "sha256": "e546345f08d473e3fb93fd0e6322a49004a22537eaf5e9bddf36ab3337b3e1b6",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-action-regenerate.webp",
+      "bytes_before": 43192,
+      "bytes_after": 13622,
+      "sha256": "2bd7c60ea24144ce075284ac35e230afb89cc735fe9b56bf87a15d7799b91811",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-action-edit.webp",
+      "bytes_before": 41104,
+      "bytes_after": 13272,
+      "sha256": "9979213c56a757394bb14d7007a1c141d333ec20392e026ff20bb8f5f89eb686",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-swipe-prev.webp",
+      "bytes_before": 33886,
+      "bytes_after": 11314,
+      "sha256": "41876538895f996a7ac386af72e0aa3f11279e1944148f0a8c672ebe2d191a1a",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-swipe-next.webp",
+      "bytes_before": 33876,
+      "bytes_after": 11420,
+      "sha256": "a9b05662503539f09c9aa523001fec9eb0529e76dfe841df2f3a495886e91598",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-scroll-thumb.webp",
+      "bytes_before": 13128,
+      "bytes_after": 5554,
+      "sha256": "f6324b84f0c44d0592cecde5e35e73c59940358544afa9b6f9c28064b8e890fb",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "sunny-extension-base.webp",
+      "bytes_before": 24242,
+      "bytes_after": 8912,
+      "sha256": "15ba599c858eff6c5502078ed4481f6f72e9cd63c036f016982f1b1bf804cde0",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-avatar-character.webp",
+      "bytes_before": 40810,
+      "bytes_after": 18778,
+      "sha256": "a0272456fac933d7835354567774c08ef02fe4abcd45bd509dca3d92437569a7",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-avatar-user.webp",
+      "bytes_before": 40878,
+      "bytes_after": 19818,
+      "sha256": "73c151be26dd8706a161005a6c1045ca43dd2c20f508cce2dbc161f409f464d3",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-badge-character.webp",
+      "bytes_before": 30666,
+      "bytes_after": 11690,
+      "sha256": "b6b4b004ef645045602ac2901fa9a76824971d91eccf9b2c6cefb62fbc7025df",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-badge-user.webp",
+      "bytes_before": 29542,
+      "bytes_after": 11598,
+      "sha256": "5276428f6d7b16cee9eefb6c8d44221402e49197815ebac772a8c4692fe71df2",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-btn-menu.webp",
+      "bytes_before": 48634,
+      "bytes_after": 23558,
+      "sha256": "a1cb8c403b15039f7e2cdb75f93f311d58d5337ad294c9e100a1a86c2b89768e",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-btn-wand.webp",
+      "bytes_before": 21358,
+      "bytes_after": 10816,
+      "sha256": "2a06f5c2f12dc35e55fd142fa8f938cd3e4935b8863083413fc0ca339b2b1143",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-btn-send.webp",
+      "bytes_before": 34796,
+      "bytes_after": 13238,
+      "sha256": "ef7b52ec581a1c723baeb4432a5a6928ac8c97a03b0a44246b80863f60b02a8e",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-btn-stop.webp",
+      "bytes_before": 44726,
+      "bytes_after": 16272,
+      "sha256": "a5cadecf21d098d61a33887d3b71f60505c74c965ffb7211a2a346a4628416a1",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-btn-blank.webp",
+      "bytes_before": 27828,
+      "bytes_after": 10198,
+      "sha256": "9febc6a5cccc4e005782a68f380c0a59cc81f651ad69ad9f3b92e2a74b7552b2",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-action-reply.webp",
+      "bytes_before": 33276,
+      "bytes_after": 12724,
+      "sha256": "894baee23e10ba252e9cfa9f1ac965e98a0b5e4f64a4961f43bfc3d57d2d2329",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-action-regenerate.webp",
+      "bytes_before": 32770,
+      "bytes_after": 12454,
+      "sha256": "23140ad9872b992218e2a9b11fdbc45d49b78e9d17ba8fc54cf02ef07d82a57d",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-action-edit.webp",
+      "bytes_before": 32160,
+      "bytes_after": 12686,
+      "sha256": "9317a7e1b135ece76fecc47900eb055d46de375b2fcffd77dd3aa04d314ba2b3",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-swipe-prev.webp",
+      "bytes_before": 32338,
+      "bytes_after": 11150,
+      "sha256": "a78511ac7afe42723d6563721e5eba26f8f9756ed81d69c1a2b10dd82d5e8f9d",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-swipe-next.webp",
+      "bytes_before": 32694,
+      "bytes_after": 11216,
+      "sha256": "54ca40743ad07801d0e229fb52de7515a6e3a4930faf70e9447078c0ae7dd4e9",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-scroll-thumb.webp",
+      "bytes_before": 15268,
+      "bytes_after": 6154,
+      "sha256": "4880f11c3863ab668daf56d55928191dd6fac5e954994e9281d415b374b1100c",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "dark-extension-base.webp",
+      "bytes_before": 19860,
+      "bytes_after": 6760,
+      "sha256": "5825ba8cfb6a5715c80a038299dab325192be4d3aa6828426502cf9f6730ee48",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "flip-sunny.webp",
+      "bytes_before": 216124,
+      "bytes_after": 61040,
+      "sha256": "c333fbd7658975c5deecf992e3990b4afcf78ba906eb2ae505ec24e695a899e4",
+      "encoding": "WebP q90, exact alpha"
+    },
+    {
+      "file": "flip-dark.webp",
+      "bytes_before": 187516,
+      "bytes_after": 56682,
+      "sha256": "d05134fe2c9459f916d14edf0c27bd0fa2ae57621a14a05999de9dfa4c2918a5",
+      "encoding": "WebP q90, exact alpha"
+    }
+  ]
+}
